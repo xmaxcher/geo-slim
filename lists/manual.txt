@@ -199,6 +199,7 @@ zoom.us
 upwork.com
 fiverr.com
 medium.com
+apptools.pw
 
 # --- Media services that left Russia ---
 spotify.com
