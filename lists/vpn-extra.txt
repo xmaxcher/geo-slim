@@ -202,6 +202,7 @@ zoom.us
 upwork.com
 fiverr.com
 medium.com
+apptools.pw
 
 # --- Media services that left Russia ---
 spotify.com
@@ -779,12 +780,14 @@ ytimg.com
 ytimg.l.google.com
 yting.com
 
-# === v2fly: нейросети вне Китая (category-ai-!cn) — 146 доменов (собрано автоматически) ===
+# === v2fly: нейросети вне Китая (category-ai-!cn) — 148 доменов (собрано автоматически) ===
 agentclientprotocol.com
+ai.dev
 ai.studio
 aicode.clients.google.com
 alkalicore-pa.clients.google.com
 alkalimakersuite-pa.clients.google.com
+alkalimakersuiteapplets.pa.clients.google.com
 ant.dev
 anthropic.team
 antigravity.google.com
