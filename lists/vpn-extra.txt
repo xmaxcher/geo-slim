@@ -163,6 +163,7 @@ lumalabs.ai
 klingai.com
 higgsfield.ai
 higgs.ai
+beeble.ai
 heygen.com
 synthesia.io
 elevenlabs.io
