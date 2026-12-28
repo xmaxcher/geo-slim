@@ -780,7 +780,7 @@ ytimg.com
 ytimg.l.google.com
 yting.com
 
-# === v2fly: нейросети вне Китая (category-ai-!cn) — 148 доменов (собрано автоматически) ===
+# === v2fly: нейросети вне Китая (category-ai-!cn) — 149 доменов (собрано автоматически) ===
 agentclientprotocol.com
 ai.dev
 ai.studio
@@ -913,6 +913,7 @@ qwenlm.ai
 searchgpt.com
 sider.ai
 spicywriter.com
+stitch.google.com
 syntx.ai
 tabbit.ai
 talkai.info
